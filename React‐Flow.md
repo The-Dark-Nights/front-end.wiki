@@ -219,21 +219,26 @@ Type:`string`
 		
    - onDrop
 		   사이드 메뉴에서 drag로 옮긴 노드를 놓으면 생기는 노드를 설정하는 함수
-			```
-			const  newNode  = {
-			id:  getId(),
+		   
+		   밑에 코드는 내려놓으면서 새로 생성되는 노드를 설정하는 부분의 코드이다
+	```
+    `const  newNode  = {    
+			id:  getId(),			
 				type,
 				name,
 				url,
 				position,
 	data: { label: (<div>{name}<img  src={url}  /></div>) },
-};
-				```
-				
+	};
+	```
+
+
+	
+			
 
 
 	   
-	 
+
 
 
 	  
