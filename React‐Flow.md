@@ -1,5 +1,6 @@
 
 
+
 # 소개
  React Flow는 노드 기반 애플리케이션을 구축하기 위한 라이브러리입니다. 이는 단순한 정적 다이어그램부터 데이터 시각화, 복잡한 시각적 편집기에 이르기까지 무엇이든 될 수 있습니다. 사용자 정의 노드 유형과 가장자리를 구현할 수 있으며 미니맵 및 뷰포트 컨트롤과 같은 구성 요소가 즉시 제공됩니다.
 
@@ -174,3 +175,65 @@ Description:
 
 Type:`string`
 
+***
+# 적용한 코드 보기
+
+ - ### 기본 노드 설정 하기 
+ ```
+ const  initialNodes  = [
+
+{
+
+	id:  "1",
+
+	data: { label:  "Node 1" },
+
+	position: { x:  100, y:  100 },
+
+	draggable:  "false",
+
+},
+
+	{ id:  "2", data: { label:  "Node 2" }, position: { x:  100, y:  200 } },
+
+];
+
+	const  initialEdges  = [{ id:  "e1-2", source:  "1", target:  "2" }];
+ ```
+ 
+ initialNodes에서 아무것도 배치하지않아도 시작하자 마자 나오는 노드 설정을 한다
+ initiaEdges에서는 노드끼리 연결하는 선을 커스텀한다
+ ***
+- ### Drag and Drop 
+   - onDragOver
+	    ```
+	   const  onDragOver  =  useCallback((event) => {
+
+				event.preventDefault();
+
+				event.dataTransfer.dropEffect  =  "move";
+
+			}, []);
+		```
+		사이드 메뉴에있는 노드를 roadmap으로 이동할 때 클릭시 실행되는 함수
+		
+   - onDrop
+		   사이드 메뉴에서 drag로 옮긴 노드를 놓으면 생기는 노드를 설정하는 함수
+			```
+			const  newNode  = {
+			id:  getId(),
+				type,
+				name,
+				url,
+				position,
+	data: { label: (<div>{name}<img  src={url}  /></div>) },
+};
+				```
+				
+
+
+	   
+	 
+
+
+	  
