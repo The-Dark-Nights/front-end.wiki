@@ -1,1 +1,1 @@
-Welcome to the front-end wiki!
+어둠을 삼키는 자, 다크나이트 팀의 front end wiki입니다.
