@@ -379,3 +379,8 @@ export const PreviousStateGood = () => {
   )
 }
 ```
+
+
+## 참고 문서
+[React Clean Code](https://betterprogramming.pub/8-ways-to-write-clean-react-code-610c502ccf39)  
+[리액트 모범 사](https://www.freecodecamp.org/korean/news/best-practices-for-react/)
